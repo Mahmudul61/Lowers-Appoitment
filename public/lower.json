@@ -1,0 +1,125 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/5hSswhgd/laywer-1.jpg",
+    "name": "Adv. Arif Hossain",
+    "speciality": "Civil Law",
+    "experience": 1,
+    "licenseNumber": "Dhaka/2023/1023",
+    "ConsultationFee": 850 ,
+    "availableDays": [ "Friday" , "saterday", "Mondey" ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/KSDwthD/lawyer6.webp",
+    "name": "Adv. Ruma Akter",
+    "speciality": "Family Law",
+    "experience": 2,
+    "licenseNumber": "Chittagong/2022/876",
+    "ConsultationFee": 1050 ,
+    "availableDays": ["Thursday","Friday","Wednesday"]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/tP4TFJ3D/lawyer7.webp",
+    "name": "Mr. Kamal Uddin",
+    "speciality": "Civil Law",
+    "experience": 3,
+    "licenseNumber": "Rajshahi/2021/1456",
+    "ConsultationFee": 1250 ,
+    "availableDays": ["Wednesday","Mondey","Sunday"]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/C5R7896D/8b94e68f-5261-4c41-bf6e-293cfc53c513-large.webp",
+    "name": "Ms. Salma Yasmin",
+    "speciality": "Family Law",
+    "experience": 2,
+    "licenseNumber": "Khulna/2022/978",
+    "ConsultationFee": 1000 ,
+    "availableDays": ["saterday" ,"Wednesday","Thursday"]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/Ld26DFTV/laywer2.jpg",
+    "name": "Adv. Rezaul Karim",
+    "speciality": "Constitutional & Human Rights Law",
+    "experience": 1,
+    "licenseNumber": "Dhaka/2023/1102",
+    "ConsultationFee": 800 ,
+    "availableDays": ["Wednesday","Thursday","Sunday" ]
+  },
+  {
+    "id": 6,
+        "image": "https://i.ibb.co.com/DHXBtdY1/laywer3.jpg",
+
+    "name": "Mr. Mahmud Hasan",
+    "speciality": "Civil Law",
+    "experience": 2,
+    "licenseNumber": "Barisal/2022/654",
+    "ConsultationFee": 980 ,
+    "availableDays": ["Tuesday","Friday"]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/5ggXwkxS/young-female-lawyer-working-in-her-office-with-a-typical-law-book-D94-AF2.jpg",
+    "name": "Ms. Farzana Jahan",
+    "speciality": "Constitutional & Human Rights Law",
+    "experience": 3,
+    "licenseNumber": "Rangpur/2021/798",
+    "ConsultationFee": 1500 ,
+    "availableDays": ["Mondey","Tuesday","Friday"]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/JRWYJDJs/download.jpg",
+    "name": "Adv.Rina khan",
+    "speciality": "Criminal Law",
+    "experience": 2,
+    "licenseNumber": "Sylhet/2022/889",
+    "ConsultationFee": 1280 ,
+    "availableDays": [ "Thursday","saterday","Wednesday"    ]
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co.com/fzKVQCWs/laywer4.jpg",
+    "name": "Mr. Tareq Rahman",
+    "speciality": "Civil Law",
+    "experience": 1,
+    "licenseNumber": "Mymensingh/2023/432",
+    "ConsultationFee": 1150 ,
+    "availableDays": ["Friday","saterday","Wednesday"]
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co.com/8LzTWBDk/medium-shot-woman-working-as-lawyer-23-2151202449.jpg",
+    "name": "Ms. Nusrat Amin",
+    "speciality": "Family Law",
+    "experience": 2,
+    "licenseNumber": "Cumilla/2022/701",
+    "ConsultationFee": 1300 ,
+    "availableDays": ["Mondey","saterday","Tuesday"]
+  },
+  {
+    "id": 11,
+    "image": "https://i.ibb.co.com/dwqy5NW8/lawyer-5.webp",
+    "name": "Adv. Hasan Mahmud",
+    "speciality": "Civil Law",
+    "experience": 3,
+    "licenseNumber": "Jessore/2021/910",
+    "ConsultationFee": 1400 ,
+    "availableDays": [ "Sunday","Sunday","Wednesday"]
+      
+  },
+  {
+    "id": 12,
+    "image": "https://i.ibb.co.com/CKqQ8dty/Jelisa-Hall-2-2402141301550.jpg",
+    "name": "Ms .Nuzifa ",
+    "speciality": "Administrative Law",
+    "experience": 1,
+    "licenseNumber": "Dhaka/2023/1188",
+    "ConsultationFee": 1320 ,
+    "availableDays": [  "Sunday" ,"Tuesday" ,"Wednesday"]
+    
+  }
+]
